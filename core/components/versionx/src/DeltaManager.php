@@ -370,7 +370,7 @@ class DeltaManager
      * @param string|null $timestamp
      * @return array
      */
-    public function getClosestDeltaFields(Type $type, \xPDOObject $object, array $fieldNames = [], string $timestamp = null): array
+    public function getClosestDeltaFields(Type $type, \xPDOObject $object, array $fieldNames = [], ?string $timestamp = null): array
     {
         $c = $this->modx->newQuery(\vxDeltaField::class);
         $c->innerJoin(\vxDelta::class, 'Delta', [

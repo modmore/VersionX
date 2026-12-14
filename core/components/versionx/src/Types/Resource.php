@@ -117,7 +117,7 @@ class Resource extends Type
      * @param string|null $deltaTimestamp
      * @return \xPDOObject
      */
-    public function afterRevert(string $action, array $fields, \xPDOObject $object, string $now, string $deltaTimestamp = null): \xPDOObject
+    public function afterRevert(string $action, array $fields, \xPDOObject $object, string $now, ?string $deltaTimestamp = null): \xPDOObject
     {
         // Be sure to call the parent method, so we get common field processing
         $object = parent::afterRevert($action, $fields, $object, $now, $deltaTimestamp);
