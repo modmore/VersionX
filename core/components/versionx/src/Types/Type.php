@@ -197,7 +197,7 @@ abstract class Type
      * @param string|null $deltaTimestamp
      * @return \xPDOObject
      */
-    public function afterRevert(string $action, array $fields, \xPDOObject $object, string $now, string $deltaTimestamp = null): \xPDOObject
+    public function afterRevert(string $action, array $fields, \xPDOObject $object, string $now, ?string $deltaTimestamp = null): \xPDOObject
     {
         foreach ($fields as $field) {
             $this->savePropertiesFields($field, $object);
